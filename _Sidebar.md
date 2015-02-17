@@ -12,6 +12,13 @@
   * [Constants](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Value-holders-(Variables-and-Constants)#constants)
   * [Type inferring](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Value-holders-(Variables-and-Constants)#type-inferring)
 * Statements
+  * [if/else if/else](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Statements#ifelse-ifelse)
+  * [while](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Statements#while)
+  * [for](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Statements#for)
+  * [switch](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Statements#switch)
+  * [break](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Statements#break)
+  * [continue](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Statements#continue)
+  * [return](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Statements#return)
 * Functions
   * Export Functions
 * Closures
