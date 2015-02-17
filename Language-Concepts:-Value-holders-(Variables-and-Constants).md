@@ -1,4 +1,4 @@
-#### Value holders (Variables and Constants)
+# Value holders (Variables and Constants)
 
 Values in ZScript can be stored in constructs called 'value holders'. There are three types of value holders: Variables, constants and function parameters. Function parameters will be discussed in the 'Function' section, the semantics of variables and constants are as follow:
 
