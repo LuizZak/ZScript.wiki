@@ -178,11 +178,11 @@ var list:[int] = [0, 1, 2];
 list[0] = 1; // List now contains [1, 1, 2]
 ```
 
-The count of items in a list can be accessed with the .Length member:
+The count of items in a list can be accessed with the .Count member:
 
 ```csharp
 var list:[int] = [0, 1, 2];
-print(list.Length);
+print(list.Count);
 ```
 
 Prints
