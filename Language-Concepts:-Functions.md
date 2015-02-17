@@ -197,3 +197,25 @@ func integerDivide(n1:int, n2:int) : int
   }
 }
 ```
+
+#### Export functions
+
+Export functions define functions not implemented by the script, but by the runtime executing the script. Export functions have the same semantics as ordinary functions, except in two aspects:
+
+##### Definition
+
+The definition of an export function is made by writing the function much the same way as a normal function, but replacing the `func` keyword with a special `@` symbol:
+
+```csharp
+// Function that queries the runtime for the current time in milliseconds
+@getTime() : int
+```
+
+Export functions cannot specify a body, since the execution of the function is not realized by the script, but by the runtime executing the script.
+
+
+###### Implementing Export Functions
+
+Since export functions are executed at the runtime, a special object needs to be created in order to run the declared functions. The implementation is described in the following page:
+
+<< TODO: Add link to implementation details of the ZScript runtime, and link the part about export functions here >>
