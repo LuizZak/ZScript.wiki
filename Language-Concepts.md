@@ -1,6 +1,6 @@
 ### Language concepts
 
-In ZScript, operations are executed by statements inside functions, with data being stored in variables and constants. The next sessions of this file explain the language's features and their usages.
+In ZScript, operations are executed by statements inside functions, with data being stored in variables and constants. The following sessions of this file explain the language's features and their usages:
 
 * [Types](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Types)
   * [Basic types](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Types#basic-types)
