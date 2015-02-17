@@ -20,7 +20,7 @@
   * [continue](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Statements#continue)
   * [return](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Statements#return)
 * [Functions](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Functions)
-  * Export Functions
+  * [Export Functions](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Functions#export-functions)
 * Closures
 * Objects
 * Sequences
