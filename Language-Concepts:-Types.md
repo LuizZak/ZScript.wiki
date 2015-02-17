@@ -1,4 +1,4 @@
-### Types
+# Types
 
 ZScript is a typed language, meaning every value has a type associated with it, and that reflects in constructs that manipulate values: variables, constants, function parameters and function return values all have a type signature that describes their expected types. Type signatures are immutable (e.g. after creating a variable that contains integers, it cannot be changed to accept any type of value other than integers).
 
