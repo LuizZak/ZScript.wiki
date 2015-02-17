@@ -4,7 +4,7 @@ Statements cannot be executed in the top-level of the file (in previous examples
 
 Functions in ZScript are defined with `func` keyword, followed by a parameter list (which can be empty; see bellow for function parameters):
 
-```csharp
+```swift
 func printHello()
 {
   print("Hello!");
@@ -38,7 +38,7 @@ func print10() : void
 
 Return types can be omitted, and when omitted, a return type of `void` is implied:
 
-```csharp
+```swift
 func example1() : void
 {
   ...
@@ -146,7 +146,7 @@ Functions can also specify a special parameter called `variadic` parameter which
 func sumMany(values:int...) : int
 {
   var sum = 0;
-  for(var i = 0; i < values.Length; i++)
+  for(var i = 0; i < values.Count; i++)
   {
     sum += values[i];
   }
@@ -163,7 +163,7 @@ Prints
 10
 ```
 
-Variadic parameters are equivalent to lists: they can be subscripted and the count of values can be accessed with the .Length member.
+Variadic parameters are equivalent to lists: they can be subscripted and the count of values can be accessed with the .Count member.
 
 *Note: Variadic parameters cannot specify a default value*
 
