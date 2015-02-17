@@ -2,6 +2,8 @@
 
 Values in ZScript can be stored in constructs called 'value holders'. There are three types of value holders: Variables, constants and function parameters. Function parameters will be discussed in the 'Function' section, the semantics of variables and constants are as follow:
 
+##### Variables
+
 Variables are created by using the 'var' keyword, followed by the variable name, and, optionally, a type and a starting value:
 
 ```csharp
@@ -36,6 +38,7 @@ integer += 10; // Sum integer with 10, and assign the result to itself
 ```
 *(Author note: the check for variable usage before initialization is not implemented yet, so trying to access the value of an uninitialised variable is not detected as a compile-time error and will result in runtime-errors)*
 
+##### Constants
 
 Much like variables, constants are created by using the 'let' keyword, followed by the constant name, a starting value and, optionally, a type:
 
