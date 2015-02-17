@@ -1,4 +1,4 @@
-#### Functions
+# Functions
 
 Statements cannot be executed in the top-level of the file (in previous examples containing what appear to be statements in the top-level are actually implied to be inside a function, and so are the next examples); in order to execute statements they must be contained within functions.
 
