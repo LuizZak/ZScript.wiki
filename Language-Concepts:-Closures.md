@@ -13,7 +13,7 @@ func createMultiplier(amount:int) : (int->int) // Define a callable return type
   return (i:int) : int => { return i * amount; }
 }
 
-var mult5 = createMultiplier(5);
+let mult5 = createMultiplier(5);
 
 // Multiply some values
 print(mult5(2));
@@ -100,15 +100,15 @@ func createMultiplier(amount:int) : (int->int)
 }
 ```
 
-Notice the returned closure: it references the `amount` parameter, which was specified in the function it is on!
+Notice the returned closure: it references the `amount` parameter, which was specified in a function parameter outside!
 
-The variables captured are specific for each time the function containing the function is called, that is, by creating multiple closures with multiple calls of createMultiplier(), each closure will reference a different `amount` value:
+The variables captured are specific for each time the function containing the closure is called, that is, by creating multiple closures with multiple calls of `createMultiplier()`, each closure will reference a different `amount` value:
 
 ```csharp
 ...
 
-var mult5 = createMultiplier(5);
-var mult7 = createMultiplier(5);
+let mult5 = createMultiplier(5);
+let mult7 = createMultiplier(5);
 
 print(mult5(2));
 print(mult7(2));
@@ -121,11 +121,11 @@ Prints
 ```
 
 
-Note that the values inside the closure do not reference a copy of the value, but the value itself. That means that if a closure modifies a captured value inside, it modifies the original value instead:
+Note that the captured variables inside closures are not copies of the original variables, but the same variables as in the outer scopes. That means that if a closure modifies a captured variables inside, it modifies the original variables as well:
 
 ```csharp
 var i = 0;
-var increment = () => { i++; } // Increments the 'i' variable by one each time this closure is called
+let increment = () => { i++; } // Increments the 'i' variable by one each time this closure is called
 
 print(i);
 increment();
@@ -145,17 +145,17 @@ Closures can be nested inside other closures, capturing variables in a nested ma
 This can allow for some interesting behaviors:
 
 ```csharp
-var createMultiplier = (operand1:int):(int->int) => {
+let createMultiplier = (operand1:int):(int->int) => {
   return (operand2:int):int => {
     return operand1 * operand2;
   };
 };
 
-var mult1 = createMultiplier(2);
-var mult2 = createMultiplier(3);
+let multBy2 = createMultiplier(2);
+let multBy3 = createMultiplier(3);
 
-print(mult2(3));
-print(mult2(3));
+print(multBy2(3));
+print(multBy3(3));
 ```
 
 Prints:
@@ -214,7 +214,7 @@ func generator(start:int = 0) : (->int)
   return () => { return start++; }
 }
 
-var g = generator(1);
+let g = generator(1);
 print(g());
 print(g());
 print(g());
@@ -235,7 +235,7 @@ And lastly, closure signatures can be inferred when creating local and global va
 ```csharp
 var start = 0;
 
-var g:(->int) = () => { return start++; };
+let g:(->int) = () => { return start++; };
 print(g());
 print(g());
 print(g());
@@ -253,7 +253,7 @@ Prints
 To prevent types of the closure signature from being inferred, simply declare them explicitly:
 
 ```csharp
-var g2:(->int) = () : void => { print("Hey there!"); };
+let g2:(->int) = () : void => { print("Hey there!"); };
 ```
 
 The above code raises an error, because since the `: void` return type was made explicit, the compiler was not able to change it to `int`, like the value holder expected.
