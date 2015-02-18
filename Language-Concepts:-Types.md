@@ -101,7 +101,7 @@ Isn't ZScript cool?
 ```
 *(I lied about the haiku part, by the way)*
 
-Single quoted strings ignore the \n, \r and \" escape characters, allowing only \' to be used:
+Single quoted strings ignore the \n, \r and \" escape characters, allowing only \' and \\ to be used:
 
 ```csharp
 'I\'m another stringy-string type thingy!';
