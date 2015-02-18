@@ -78,7 +78,7 @@ Closures, having a callable type signature, can specify a return value on its de
 ```csharp
 () : int => { return 0; };
 ```
-*Note: Just like functions, closures have their return type checked, and the same errors that apply to a function apply to a closure.*
+*Note: Just like functions, closures have their return type checked, and the same errors that apply to a function in that context, like returning values on a void return type, apply to a closure.*
 
 And just like in a function, the return type can be omitted, assuming a void closure:
 
