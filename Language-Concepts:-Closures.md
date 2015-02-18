@@ -228,14 +228,34 @@ Prints
 
 The closure had no explicit return type, and since it was omitted, it was automatically inferred as int.
 
-### 3. Used in value holder declarations
+### 3. Assigned to callable-typed object
 
-And lastly, closure signatures can be inferred when creating local and global variables, like in the in-lined implementation of the function in the section above:
+Closure signatures can be inferred when creating local and global variables, like in the in-lined implementation of the function in the section above:
 
 ```csharp
 var start = 0;
 
 let g:(->int) = () => { return start++; };
+print(g());
+print(g());
+print(g());
+```
+Prints
+```
+0
+1
+2
+```
+
+### 4. Used in value holder declarations
+
+And lastly, closures can also be inferred when assigned to a value holder that has a signature of callable type:
+
+```csharp
+var start = 0;
+
+var g:(->int);
+g = () => { return start++; };
 print(g());
 print(g());
 print(g());
