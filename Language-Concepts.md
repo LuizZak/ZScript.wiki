@@ -27,6 +27,5 @@ In ZScript, operations are executed by statements inside functions, with data be
 * [Functions](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Functions)
   * [Export Functions](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Functions#export-functions)
 * [Closures](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Closures)
-* Closures
 * Objects
 * Sequences
