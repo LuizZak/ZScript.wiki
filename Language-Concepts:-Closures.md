@@ -163,3 +163,97 @@ Prints:
 6
 9
 ```
+
+## Closure type inference
+
+When writing closure parameters and return types, a type must be specified, but some conditions present the opportunity to allow the compiler to decide what those types will be, and infer the whole closure signature, including parameter and return types.
+
+Type inference of closures occur in the given scenarios:
+
+### 1. Passed as functions arguments
+
+```csharp
+func printTenOnThat(c:(->int))
+{
+  print(c(i));
+}
+
+printThat(() => { return 10; });
+```
+Prints
+```
+10
+```
+
+In the above example, the return type of the closure is omitted, but since it is being passed to a typed function argument, it infers the type `(->int)` from the argument's signature, allowing it to return a value.
+
+The above is also possible with closure arguments:
+
+```csharp
+func callWithTen(c:(int->))
+{
+  c(10);
+}
+
+callWithTen(i => { print(i + 10); });
+```
+Prints
+```
+10
+```
+
+In this case, the `i` parameter from the closure was inferred the type `int` from the parameter's signature.
+
+### 2. Used as return values
+
+In return values, the same type inferring mechanics apply:
+
+```csharp
+func generator(start:int = 0) : (->int)
+{
+  return () => { return start++; }
+}
+
+var g = generator(1);
+print(g());
+print(g());
+print(g());
+```
+Prints
+```
+0
+1
+2
+```
+
+The closure had no explicit return type, and since it was omitted, it was automatically inferred as int.
+
+### 2. Used in value holder declarations
+
+And lastly, closure signatures can be inferred when creating local and global variables, like in the in-lined implementation of the function in the section above:
+
+```csharp
+var start = 0;
+
+var g:(->int) = () => { return start++; };
+print(g());
+print(g());
+print(g());
+```
+Prints
+```
+0
+1
+2
+```
+
+
+##### Preventing automatic inferring
+
+To prevent types of the closure signature from being inferred, simply declare them explicitly:
+
+```csharp
+var g2:(->int) = () : void => { print("Hey there!"); };
+```
+
+The above code raises an error, because since the `: void` return type was made explicit, the compiler was not able to change it to `int`, like the value holder expected.
