@@ -228,7 +228,7 @@ Prints
 
 The closure had no explicit return type, and since it was omitted, it was automatically inferred as int.
 
-### 2. Used in value holder declarations
+### 3. Used in value holder declarations
 
 And lastly, closure signatures can be inferred when creating local and global variables, like in the in-lined implementation of the function in the section above:
 
