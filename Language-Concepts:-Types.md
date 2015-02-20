@@ -271,6 +271,8 @@ func sum(num1: any, num2: any) : any
 sum(true, true); // This causes a runtime error because boolean values cannot be summed, but the error is not catched at compile-time!
 ```
 
+##### Mixing `any` and non-`any` in expressions
+
 It's important to notice, though, that operations cannot mix `any` and non-`any` types. In order to utilize `any`-typed values in expressions, an explicit cast must be performed:
 
 ```csharp
