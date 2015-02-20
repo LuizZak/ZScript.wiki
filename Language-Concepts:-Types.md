@@ -271,6 +271,24 @@ func sum(num1: any, num2: any) : any
 sum(true, true); // This causes a runtime error because boolean values cannot be summed, but the error is not catched at compile-time!
 ```
 
+It's important to notice, though, that operations cannot mix `any` and non-`any` types. In order to utilize `any`-typed values in expressions, an explicit cast must be performed:
+
+```csharp
+var intValue:int = 5;
+var anyValue:any = 6;
+
+print(intValue + anyValue);      // Invalid: Cannot sum integer with 'any' values
+print(intValue + (int)anyValue); // Valid!
+```
+
+Although you can assign `any` values to variables freely
+
+```csharp
+var intValue:int = 5;
+var anyValue:any = 6;
+
+intValue = anyValue; // Valid: value is implicitly cast to 'int'. Notice that if anyValue is not a valid integer, a runtime error is raised.
+```
 
 ##### Void type
 
