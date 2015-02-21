@@ -1,4 +1,5 @@
-* [Basic types](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Types#basic-types)
+* [Types](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Types) 
+ * [Basic types](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Types#basic-types)
   * [Numeric types](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Types#numeric-types)
   * [Boolean type](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Types#boolean-type)
   * [String type](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Types#string-type)
