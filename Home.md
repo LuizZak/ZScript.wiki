@@ -73,6 +73,6 @@ Statements | Implemented | Modifications for the `switch` statement are planned,
 Functions  | Implemented | Working completely.
 Export Functions  | Partially Implemented | Same implications to function parameters, see above.
 Closures  | Partially Implemented | Fully working, can capture the variables of the function they are being executed in, including capturing of other closures. Same implications to function parameters, see above.
-Objects (i.e. classes)  | Not Implemented | 
+Classes  | Partially Implemented | Can create and execute classes. Still lacks type propagation of fields and methods, and the behavior of defining colliding fields in base and sub classes is not defined yet.
 Sequences | Not Implemented | 
 Type Alias | Not Implemented | Still evaluating the necessity of type aliases, but syntax is already drafted.
