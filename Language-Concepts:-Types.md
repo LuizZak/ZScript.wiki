@@ -190,12 +190,86 @@ Prints
 3
 ```
 
+##### Dictionaries
+
+Dictionaries in ZScript are typed collections of values mapped by keys. When storing and retrieving values from a dictionary, a key must be specified which will uniquely identify that value in the dictionary.  
+*Author's note: Currently, dictionaries map into a bare `System.Collections.Generic.Dictionary<TKey,TValue>` object*
+
+A dictionary type is defined with a `[keyType: valueType]` syntax:
+
+```csharp
+var dict:[int: string]; // Dictionary of string values mapped by integers
+```
+
+Dictionary literals can be defined by specifying `key : value` entries separated by commas between square brackets, and values in a dictionary can be accessed with a subscript (value between square brackets) syntax:
+
+```csharp
+var dict:[int: string] = [2: "Steve", 3: "John"];
+
+print(dict[2]);
+print(dict[3]);
+```
+Prints:
+```csharp
+Steve
+John
+```
+
+Empty dictionary literals can be specified with a lone colon between square brackets (`[:]`):
+
+```csharp
+var dict:[int: string] = [:];
+```
+*Note: When the type of an empty dictionary cannot be inferred, it defaults to `[any: any]`*
+
+Dictionaries are mutable, and entries of a dictionary can be modified with an assignment to a subscripted key:
+
+```csharp
+var dict:[string: bool] = [:];
+
+dict['entry1'] = true;
+dict['entry2'] = false;
+dict['entry1'] = true; // Assigning on the same key replaces the old values
+```
+
+Dictionaries, like arrays, are strongly typed, so trying to insert objects of different types into a dictionary raises errors:
+
+```csharp
+var dict:[int: string];
+
+dict[0] = 0;
+// Invalid: Dictionary 'dict' expects values of type string
+
+dict['sneakyString'] = '';
+// Invalid: Dictionary 'dict' expects keys of type int 
+```
+
+Do note that trying to access a dictionary with a key that does not exists results in a runtime error.
+
+To verify the existence of keys and values in a dictionary, use the `ContainsKey` and `ContainsValue` methods:
+
+```csharp
+var dict:[int: string] = [0: "apples", 1: "oranges"];
+
+if(dict.ContainsKey(0))
+  print(dict[0]);
+
+if(dict.ContainsValue("pears"))
+  print("Has pears!");
+```
+
+Prints:
+```csharp
+apples
+```
+
 ##### Object type
 
-Objects are another type of collections of items, but differently from lists, the values are accesed by key, with the type of the key always being a string. The signature for an object is the 'object' type name.
+Objects are another type of collections of items, but differently from lists, the values are accessed by key, with the type of the key always being a string. The signature for an object is the 'object' type name.  
 *Author's note: Currently, objects map into an encapsulated C#'s System.Collections.Generic.Dictionary<string, object> object*
 
-Objects are not typed, and any key can contain any type of value within it.
+Unlike dictionaries, values in objects are not typed, and any key can contain any type of value within it. The keys, however, must be a string type.
+*Note that optionally an entry can be specified without quotes, but it always resolves to a string internally.*
 
 Object literals are defined by enclosing pairs of 'key : value' entries in curly brackets ('{' and '}'):
 
