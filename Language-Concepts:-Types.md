@@ -229,10 +229,10 @@ var dict:[string: bool] = [:];
 
 dict['entry1'] = true;
 dict['entry2'] = false;
-dict['entry1'] = true; // Assigning on the same key replaces the old values
+dict['entry1'] = true; // Assigning on the same key twice replaces the old value
 ```
 
-Dictionaries, like arrays, are strongly typed, so trying to insert objects of different types into a dictionary raises errors:
+Dictionaries, like arrays, are strongly typed, so trying to insert objects of different types into a dictionary or trying to subscript a dictionary with an invalid key type raises errors:
 
 ```csharp
 var dict:[int: string];
