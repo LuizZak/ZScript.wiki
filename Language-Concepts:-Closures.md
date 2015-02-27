@@ -83,7 +83,7 @@ Closures, having a callable type signature, can specify a return value on its de
 And just like in a function, the return type can be omitted, assuming a void closure:
 
 ```csharp
-// Spooky empty closure; What could have caused the rushed departure of the statements that once lived inside? Maybe we will never know... *spooky lightnings*
+// Spooky empty closure; What could have caused the rushed departure of the statements that once lived within? Maybe we will never know... *spooky lightnings*
 () => { }
 ```
 
