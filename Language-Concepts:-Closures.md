@@ -66,7 +66,7 @@ The part containing the parameter list and return type have the same semantics o
 If the closure has a single parameter, the parenthesis around the parameter can be omitted:
 
 ```csharp
-var printUpper = str:string => { print(str.ToUpper()); };
+var printUpper = str:string => { print(str.ToUpperCase()); };
 ```
 *Note: The curly brackets enclosing the body are always required*
 
