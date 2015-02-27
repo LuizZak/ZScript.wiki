@@ -287,7 +287,7 @@ var person:object = { name: "John Doe", age: 30 };
 var name = person.name;     // name now equals to "John Doe"
 
 // Subscription; notice that the value between the brackets must be a string
-var age = person["age"];    // age now equals to 30. Note that age is of 'any' type, because objects do not have typed values
+var age = person["age"];    // age now equals to 30. Note that age is inferred an 'any' type from the operation, because objects always store 'any' values
 ```
 
 Additionally, entry names in an object literal can be specified enclosed in a string
