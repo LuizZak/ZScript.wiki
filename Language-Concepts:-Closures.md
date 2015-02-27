@@ -199,7 +199,7 @@ callWithTen(i => { print(i + 10); });
 ```
 Prints
 ```
-10
+20
 ```
 
 In this case, the `i` parameter from the closure was inferred the type `int` from the parameter's signature.
@@ -226,9 +226,9 @@ Prints
 2
 ```
 
-The closure had no explicit return type, and since it was omitted, it was automatically inferred as int.
+The closure had no explicit return type, and since it was omitted, it was automatically inferred as int from the function's return type `(->int)`.
 
-### 3. Assigned to callable-typed object
+### 3. Used in value holder declarations
 
 Closure signatures can be inferred when creating local and global variables, like in the in-lined implementation of the function in the section above:
 
@@ -247,7 +247,7 @@ Prints
 2
 ```
 
-### 4. Used in value holder declarations
+### 4. Assigned to callable-typed variable
 
 And lastly, closures can also be inferred when assigned to a value holder that has a signature of callable type:
 
@@ -276,4 +276,4 @@ To prevent types of the closure signature from being inferred, simply declare th
 let g2:(->int) = () : void => { print("Hey there!"); };
 ```
 
-The above code raises an error, because since the `: void` return type was made explicit, the compiler was not able to change it to `int`, like the value holder expected.
+The above code raises an error, because since the `: void` return type was made explicit, the compiler was not able to infer it to `int`, like the value holder expected, creating a mismatched type error.
