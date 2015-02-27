@@ -268,8 +268,8 @@ apples
 Objects are another type of collections of items. Differently from lists and like dictionaries, the values are accessed by key, with the type of the key always being a string. The signature for an object is the 'object' type name.  
 *Author's note: Currently, objects map into an encapsulated C#'s `System.Collections.Generic.Dictionary<string, object>` object*
 
-Unlike dictionaries, values in objects are not typed, and any key can contain any type of value within it. The keys, however, must be a string type.
-*Note that optionally an entry can be specified without quotes, but it always resolves to a string internally.*
+Unlike dictionaries, values in objects are not typed, and any key can contain any type of value within it. The keys, however, must be a string type.  
+*Note that although an entry can be specified without quotes (see bellow), it always resolves to a string internally.*
 
 Object literals are defined by enclosing pairs of 'key : value' entries in curly brackets ('{' and '}'):
 
