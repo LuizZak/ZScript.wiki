@@ -287,7 +287,7 @@ var person:object = { name: "John Doe", age: 30 };
 var name = person.name;     // name now equals to "John Doe"
 
 // Subscription; notice that the value between the brackets must be a string
-var age = person["age"];    // age now equals to 30
+var age = person["age"];    // age now equals to 30. Note that age is of 'any' type, because objects do not have typed values
 ```
 
 Additionally, entry names in an object literal can be specified enclosed in a string
@@ -300,7 +300,7 @@ var obj1:object = { "entry with spaces": 10 };
 var value = obj1["entry with spaces"];
 ```
 
-Trying to access entries not present in an object result in a null value being returned:
+Unlike with dictionaries, trying to access entries not present in an object will result in a null value being returned, instead of a runtime error:
 
 ```csharp
 var obj1:object = { existing: 10 };
