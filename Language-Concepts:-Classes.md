@@ -2,7 +2,9 @@
 
 # Classes
 
-In ZScript, it is possible to program in an [OOP](http://en.wikipedia.org/wiki/Object-oriented_programming) manner by creating and manipulating classes.
+In ZScript, it is possible to program in an [OOP](http://en.wikipedia.org/wiki/Object-oriented_programming) manner by using class constructs.
+
+Classes behave much like in other OOP programming languages: they couple fields with functions in a single object.
 
 Bellow is an example of a class implemented in ZScript
 
@@ -23,7 +25,7 @@ class FriendlyClass
 }
 
 ...
-var friendly = FriendlyClass(); // Note there's no 'new' before calling the constructor
+var friendly = FriendlyClass("John Doe"); // Note there's no 'new' before calling the constructor
 friendly.sayHello();
 ```
 
