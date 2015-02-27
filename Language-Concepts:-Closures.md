@@ -100,7 +100,7 @@ func createMultiplier(amount:int) : (int->int)
 }
 ```
 
-Notice the returned closure: it references the `amount` parameter, which was specified in a function parameter outside!
+Notice the returned closure: it references the `amount` variable, which was specified in a function parameter outside!
 
 The variables captured are specific for each time the function containing the closure is called, that is, by creating multiple closures with multiple calls of `createMultiplier()`, each closure will reference a different `amount` value:
 
