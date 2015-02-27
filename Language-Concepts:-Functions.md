@@ -17,7 +17,7 @@ func printHello()
 Functions in ZScript can be made to return values to the caller by adding a `: <type>` bit after the parenthesis:
 
 ```csharp
-// Function that is guaranteed to return a non-randomly chosen value 10 to the caller. Very useful when no randomness is expected
+// Function that is guaranteed to return the non-randomly-chosen value 10 to the caller. Very useful when no randomness is expected
 func nonrandom() : int // Specifies that the function returns an int
 {
   return 10;
