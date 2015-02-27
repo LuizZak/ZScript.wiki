@@ -201,7 +201,7 @@ A dictionary type is defined with a `[keyType: valueType]` syntax:
 var dict:[int: string]; // Dictionary of string values mapped by integers
 ```
 
-Dictionary literals can be defined by specifying `key : value` entries separated by commas between square brackets, and values in a dictionary can be accessed with a subscript (value between square brackets) syntax:
+Dictionary literals can be defined by specifying `key : value` entries separated by commas between square brackets ('[' and ']'), and values in a dictionary can be accessed with a subscript syntax (like lists):
 
 ```csharp
 var dict:[int: string] = [2: "Steve", 3: "John"];
