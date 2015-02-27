@@ -326,7 +326,7 @@ var value1:int   = sum(2, 2);     // value1 is now the integer number 2
 var value2:float = sum(2.0, 2.0); // value2 is now the float number 2.0
 ```
 
-Any place you can use a type name, you can use `any`:
+Any place you can use a type name, you can use `any` to specify type indifference:
 
 ```csharp
 var list:[any] = [0, "string", 1.0]; // Defines a variable containing list of assorted values
@@ -347,7 +347,7 @@ sum(true, true); // This causes a runtime error because boolean values cannot be
 
 ##### Mixing `any` and non-`any` in expressions
 
-It's important to notice, though, that operations cannot mix `any` and non-`any` types. In order to utilize `any`-typed values in expressions, an explicit cast must be performed:
+It's important to notice, though, that binary expressions cannot mix `any` and non-`any` types within them. In order to utilize `any`-typed values in these expressions, an explicit cast must be performed:
 
 ```csharp
 var intValue:int = 5;
@@ -370,7 +370,7 @@ intValue = anyValue; // Valid: value is implicitly cast to 'int'. Notice that if
 
 `void` is a special type that is used to mark function return values specifically. The only allowed place to use a void type is in function return type (more about functions is explained in the next sections). Trying to create value holders of type void, or assigning a void-typed value to any value holder is considered a compile-time error.
 
-Void signals that a function does not return a value, and is used to avoid trying to perform invalid operations with functions, like assigning variables to the return type of functions that do not return a value at all.
+Void signals that a function does not return a value, and is used to avoid trying to perform invalid operations with functions, like assigning variables to the return of functions that do not return a value at all.
 
 
 ##### Callable type
