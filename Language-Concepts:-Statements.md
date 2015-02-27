@@ -306,7 +306,7 @@ Sample 4:
 ```csharp
 var dogId = 1;
 
-switch(saladOrders)
+switch(dogId)
 {
   case 1:
     print("Spike");
