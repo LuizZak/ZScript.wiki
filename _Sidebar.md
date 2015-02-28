@@ -24,5 +24,5 @@
 * [Functions](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Functions)
   * [Export Functions](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Functions#export-functions)
 * [Closures](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Closures)
-* Objects
+* [Classes](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Classes)
 * Sequences
