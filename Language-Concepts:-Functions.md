@@ -24,7 +24,7 @@ func nonrandom() : int // Specifies that the function returns an int
 }
 ```
 
-Return types are also the only valid place `void` is an accepted type, used to infer that a function returns no value:
+Return types are also the only valid place `void` is an accepted type, used to explicitly declare that a function returns no value:
 
 ```csharp
 // Handy shorcut function for when routinely printing 10: It saves you exactly 0 characters over writing 'print(10)', and was a standard coding practice back in the golden 'C' ages.
@@ -45,7 +45,7 @@ func example1() : void
 }
 func example2()
 {
-  
+  ...
 }
 ```
 
