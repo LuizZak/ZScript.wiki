@@ -300,7 +300,7 @@ because the `case 2` label didn't contain a `break` statement: the code 'flowed'
 
 It is possible to use a value holder definition as a switch expression, and that lets you access the value that was switched upon. This is useful in situations where the switch and case labels are composed of complex expressions, the value of which you may want to reference inside a case label:
 
-```csharp
+```swift
 for(var i:int = 2; i < 5; i++)
 {
   for(var j:int = 1; j < 5; j++)
