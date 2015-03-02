@@ -2,16 +2,16 @@
 
 ZScript features a very handy and familiar set of control flow statements:
 
-* `if/else if/else`
-* `while`
-* `for`
-* `switch`
+* [`if/else if/else`](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Statements#ifelse-ifelse)
+* [`while`](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Statements#while)
+* [`for`](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Statements#for)
+* [`switch`](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Statements#switch)
 
 and miscellaneous statements:
 
-* `return`
-* `break`
-* `continue`
+* [`return`](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Statements#return)
+* [`break`](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Statements#break)
+* [`continue`](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Statements#continue)
 * variables and constant declarations (discussed earlier)
 
 Blocks of statements can be grouped with curly brackets ('{' and '}'), and can be used in place statements are accepted.
@@ -295,6 +295,35 @@ Three salad orders for the table - damn, these 'sum healthy people!
 
 because the `case 2` label didn't contain a `break` statement: the code 'flowed' through the next case label instead.  
 *Author's note: I'm currently evaluating a non-gotcha alternative to implicit case fall-through in the form of a special syntax that makes the fall-through explicit*
+
+###### Switch statement variable
+
+It is possible to use a value holder definition as a switch expression, and that lets you access the value that was switched upon. This is useful in situations where the switch and case labels are composed of complex expressions, the value of which you may want to reference inside a case label:
+
+```csharp
+for(var i:int = 2; i < 5; i++)
+{
+  for(var j:int = 1; j < 5; j++)
+  {
+    switch(let value = i % j)
+    {
+      case 1:
+      case 2:
+      case 3:
+      case 4:
+        print(i, '%', '=', value);
+    }
+  }
+}
+```
+Prints:
+```
+2 % 3 = 2 
+2 % 4 = 2 
+3 % 2 = 1 
+3 % 4 = 3 
+4 % 3 = 1 
+```
 
 
 ##### Things to consider with switch statement
