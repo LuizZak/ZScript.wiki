@@ -10,7 +10,7 @@ Closure sample:
 // Function that returns a callable closure that multiplies values provided by a set amount
 func createMultiplier(amount:int) : (int->int) // Define a callable return type
 {
-  return (i:int) : int => { return i * amount; }
+  return (i:int) : int => { return i * amount; };
 }
 
 let mult5 = createMultiplier(5);
