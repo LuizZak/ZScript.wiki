@@ -211,7 +211,7 @@ In return values, the same type inferring mechanics apply:
 ```csharp
 func generator(start:int = 0) : (->int)
 {
-  return () => { return start++; }
+  return () => { return start++; };
 }
 
 let g = generator(1);
