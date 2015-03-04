@@ -67,12 +67,12 @@ Some of the features proposed by the language are not fully implemented, and som
 Feature  | Status | Author's thoughs
 ------------- | ------------- | ------------
 Variables & constants  | Implemented | Still missing things like analysis of initialization before usages.
-Type System | Partially Implemented | A static type system is in place, but some functionalities are not yet implemented, like binding to native types, for example. I'm also not fully sure about the ability of the type system to infer a common type between two types, it currently allows things like inferring that a list that contains integers and floats as of '[float]' type, when it really contains integers, too.
-Expression Evaluation | Partially Implemented | Still missing emision of implicit and explicit type cast instructions, making the type system not fully safe. All other aspects are fully implemented, though.
+Type System | Partially Implemented | A static type system is in place, and it can already bind types to their corresponding native types. There's still no native class binding, so trying to cast classes or use classes in generic structures like lists and dictionaries results in errors. I'm also not fully sure about the ability of the type system to infer a common type between two types, it currently allows things like inferring that a list that contains integers and floats as of '[float]' type, when it really contains integers, too.
+Expression Evaluation | Implemented | Working completely.
 Statements | Implemented | Modifications for the `switch` statement are planned, though.
 Functions  | Implemented | Working completely.
-Export Functions  | Partially Implemented | Same implications to function parameters, see above.
+Export Functions  | Implemented | Working completely.
 Closures  | Partially Implemented | Fully working, can capture the variables of the function they are being executed in, including capturing of other closures. Same implications to function parameters, see above.
-Classes  | Partially Implemented | Can create and execute classes. Still lacks type propagation of fields and methods, and the behavior of defining colliding fields in base and sub classes is not defined yet.
-Sequences | Not Implemented | 
-Type Alias | Not Implemented | Still evaluating the necessity of type aliases, but syntax is already drafted.
+Classes  | Partially Implemented | Can create and execute classes, create inheritances, propagate types of fields and methods, and perform basic integrity tests, like field/method collisions and basic overriding checks. There is no way of modifying the access of members, yet.
+Sequences | Not Implemented | Can be parsed, though.
+Type Alias | Not Implemented | Still evaluating the necessity of type aliases, but syntax is already drafted, and type aliases are already parsed and collected.
