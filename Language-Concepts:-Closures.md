@@ -173,12 +173,12 @@ Type inference of closures occur in the given scenarios:
 ### 1. Passed as functions arguments
 
 ```csharp
-func printTenOnThat(c:(->int))
+func printThat(c:(->int))
 {
-  print(c(i));
+  print(c());
 }
 
-printTenOnThat(() => { return 10; });
+printThat(() => { return 10; });
 ```
 Prints
 ```
