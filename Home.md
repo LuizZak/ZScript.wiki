@@ -72,7 +72,7 @@ Expression Evaluation | Implemented | Working completely.
 Statements | Implemented | Modifications for the `switch` statement are planned, though.
 Functions  | Implemented | Working completely.
 Export Functions  | Implemented | Working completely.
-Closures  | Partially Implemented | Fully working, can capture the variables of the function they are being executed in, including capturing of other closures. Same implications to function parameters, see above.
+Closures  | Implemented | Fully working, can capture the variables of the function they are being executed in, including capturing of other closures.
 Classes  | Partially Implemented | Can create and execute classes, create inheritances, propagate types of fields and methods, and perform basic integrity tests, like field/method collisions and basic overriding checks. There is no way of modifying the access of members, yet.
 Sequences | Not Implemented | Can be parsed, though.
 Type Alias | Not Implemented | Still evaluating the necessity of type aliases, but syntax is already drafted, and type aliases are already parsed and collected.
