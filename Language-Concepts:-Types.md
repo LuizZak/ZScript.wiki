@@ -411,7 +411,7 @@ func larger(i1:int, i2:int) : bool
 
 // Assignments of callable types are also type-checked: if the type signature of the variable
 // and the type signature of the 'comp' function didn't match, an error would be raised here
-var isFirstLarger:(int,int -> bool) = comp;
+var isFirstLarger:(int,int -> bool) = larger;
 
 // Here, the function call is allowed because isFirstLarger has a callable type
 var areEqual:bool = isFirstLarger(2, 3); // returns false, by the way
