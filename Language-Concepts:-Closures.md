@@ -178,7 +178,7 @@ func printTenOnThat(c:(->int))
   print(c(i));
 }
 
-printThat(() => { return 10; });
+printTenOnThat(() => { return 10; });
 ```
 Prints
 ```
