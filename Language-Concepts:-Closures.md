@@ -96,7 +96,7 @@ An example of closure capturing was displayed on the first sample in this file, 
 ```csharp
 func createMultiplier(amount:int) : (int->int)
 {
-  return (i:int) : int => { return i * amount; }
+  return (i:int) : int => { return i * amount; };
 }
 ```
 
@@ -125,7 +125,7 @@ Note that the captured variables inside closures are not copies of the original 
 
 ```csharp
 var i = 0;
-let increment = () => { i++; } // Increments the 'i' variable by one each time this closure is called
+let increment = () => { i++; }; // Increments the 'i' variable by one each time this closure is called
 
 print(i);
 increment();
