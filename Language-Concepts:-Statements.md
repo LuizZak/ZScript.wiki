@@ -420,7 +420,7 @@ Sample 2:
 ```csharp
 var count:int = 0;
 
-for(;;count++)
+for(;;)
 {
     print(count);
     
