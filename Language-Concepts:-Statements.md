@@ -311,7 +311,7 @@ for(var i:int = 2; i < 5; i++)
       case 2:
       case 3:
       case 4:
-        print(i, '%', '=', value);
+        print(i, '%', j, '=', value);
     }
   }
 }
