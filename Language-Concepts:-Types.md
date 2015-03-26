@@ -448,3 +448,44 @@ var n2:int  = 3;
 var n3 = n1! + n2; // The exclamation mark after n1 unwraps the optional and returns the containing value
 ```
 ***Note:*** *Be careful, though, as unwrapping an optional type that contains a null value during runtime results in an exception! To check whether a variable contains a null value, verify whether it equates it to null first (e.g. `if (n1 != null) { <n1 is not null...> }`)*
+
+#### Null-conditional operations
+
+Sometimes, it's desired to perform an operation on an optional value that can be ignored if the value contained within is null. In order to avoid long `if(value != null) { // do something... }` boilerplate, a special syntax is provided for dealing with optional resolving: Null-conditional operations.
+
+Null-conditionals provide a special syntax for function calls, field accesses and array accesses (or `subscription`) to values that are safely ignored if the underlying value is null
+
+```csharp
+// Define a simple chirping bird
+class Bird {
+  func chirp() {
+    print("Tweet!");
+  }
+}
+
+var birdie:Bird? = Bird(); // Optional bird value
+
+birdie!.chirp(); // Unwrapping - it's dangerous to execute because null values result in runtime errors!
+birdie?.chirp(); // Null-conditional - safely ignores if the value is null
+
+birdie = null; // Let's nullify it and see what happens...
+birdie?.chirp(); // No errors - the operation is null-conditional
+```
+Prints:
+```
+Tweet!
+Tweet!
+```
+
+The last `chirp` call does not raises an error because of the special `?` operator used between the value and the function call.
+
+Null-conditionals can be used to fetch values inside other values as well:
+
+```csharp
+var list:[int]? =  ...; // Create an optional list of integers
+var n1:int? = list?[0]; // Fetch the first integer, if list is not null.
+```
+
+On the example above, the null-conditional in `list?[0]` returns an `int?`-typed value, because the operation may or may not succeed, depending on whether or not `list` contains a value.
+
+*Note: Any operation that contains a null-conditional operator will return an optional type for the resulting type of the expression*
