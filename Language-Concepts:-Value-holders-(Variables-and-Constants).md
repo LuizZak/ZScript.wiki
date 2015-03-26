@@ -28,10 +28,10 @@ integer += 10; // Sum integer with 10, and assign the result to itself
 // Now integer contains '15'
 ```
 
-Variables may also optionally start value-less:
+Optional-typed variables may also start value-less:
 
 ```csharp
-var integer:int;
+var integer:int?;
 integer = 5;   // Set the contents of integer to 5
 integer += 10; // Sum integer with 10, and assign the result to itself
 // Now integer contains '15'
@@ -69,10 +69,10 @@ let name = "Joe McDoe"; // 'name' was inferred type 'string'
 integer = "sneakyString"; // Error: While 'integer' had no type provided, it was automatically inferred the type 'int', so no other value types can be assigned to it
 ```
 
-Creating a type-less, valueless variable defaults the type of the value to 'any':
+Creating a type-less, valueless variable defaults the type of the value to 'any?':
 
 ```csharp
-var anything; // Equivalent to 'var anything:any;'
+var anything; // Equivalent to 'var anything:any?;'
 anything = 10;
 anything = "abc"; // Allowed, the variable 'anything' can hold any type due to the conditions it was initialized in
 ```
