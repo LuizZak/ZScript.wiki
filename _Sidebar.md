@@ -9,7 +9,7 @@
   * [`any` type](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Types#any-type)
   * [Void type](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Types#void-type)
   * [Callable types](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Types#callable-type)
- * [Optional Types](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Types#optionals)
+  * [Optional Types](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Types#optionals)
 * [Value holders (Variables and Constants)](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Value-holders-%28Variables-and-Constants%29)
   * [Variables](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Value-holders-(Variables-and-Constants)#variables)
   * [Constants](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Value-holders-(Variables-and-Constants)#constants)
