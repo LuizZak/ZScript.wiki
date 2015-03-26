@@ -300,13 +300,13 @@ var obj1:object = { "entry with spaces": 10 };
 var value = obj1["entry with spaces"];
 ```
 
-Unlike with dictionaries, trying to access entries not present in an object will result in a null value being returned, instead of a runtime error:
+Unlike with dictionaries, trying to access entries not present in an object will result in an optional value being returned, instead of a runtime error:
 
 ```csharp
 var obj1:object = { existing: 10 };
 
 var value1 = obj1.existing; // value1 now equals to 10
-var value2 = obj1.unexisting; // 'unexisting' entry does not exists in the object, so null is returned; value2 now equals to 'null'
+var value2 = obj1.unexisting; // 'unexisting' entry does not exists in the object, so null is returned; value2 now equals to an optional 'any' type
 ```
 
 ##### `any` type
