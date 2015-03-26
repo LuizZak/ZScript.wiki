@@ -424,3 +424,27 @@ var someVoidFunc:(int->void) = ...;
 
 var assign = someVoidFunc(); // Invalid: Callable 'someVoidFunc' returns void, which is not a valid type for a variable
 ```
+
+### Optionals
+
+In ZScript, values cannot directly represent `null` to specify a lack of value, instead values that can be null need to be specified as an Optional type.
+
+Optionals are created by appending a question mark `?` after a type specifier:
+
+```csharp
+var maybeInt:int? = null; // maybeInt is an optional integer type
+var arrayMaybes:[float?] = [0.0, null]; // arrayMaybes is an array of optional float types
+```
+Any type can be made optional this way.
+
+##### Unwrapping
+
+Binary operations, function calls, field and array accesses cannot be directly executed on optionals; to perform operations on optional types, you need to `unwrap` the optional back into its primitive type. You can do this by appending `!` after an optional value;
+
+```csharp
+var n1:int? = 2;
+var n2:int  = 3;
+
+var n3 = n1! + n2; // The exclamation mark after n1 unwraps the optional and returns the containing value
+```
+***Note:*** *Be careful, though, as unwrapping an optional type that contains a null value during runtime results in an exception! To check whether a variable contains a null value, verify whether it equates it to null first (e.g. `if (n1 != null) { <n1 is not null...> }`)*
