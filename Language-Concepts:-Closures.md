@@ -254,11 +254,11 @@ And lastly, closures can also be inferred when assigned to a value holder that h
 ```csharp
 var start = 0;
 
-var g:(->int);
+var g:(->int)?;
 g = () => { return start++; };
-print(g());
-print(g());
-print(g());
+print(g?());
+print(g?());
+print(g?());
 ```
 Prints
 ```
