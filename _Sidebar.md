@@ -10,6 +10,8 @@
   * [Void type](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Types#void-type)
   * [Callable types](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Types#callable-type)
   * [Optional Types](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Types#optionals)
+    * [Unwrapping](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Types#unwrapping)
+    * [Null-conditional](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Types#null-conditional-operations)
 * [Value holders (Variables and Constants)](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Value-holders-%28Variables-and-Constants%29)
   * [Variables](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Value-holders-(Variables-and-Constants)#variables)
   * [Constants](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Value-holders-(Variables-and-Constants)#constants)
