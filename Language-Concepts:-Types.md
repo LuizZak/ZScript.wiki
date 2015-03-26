@@ -453,6 +453,12 @@ var n3 = n1! + n2; // The exclamation mark after n1 unwraps the optional and ret
 
 Sometimes, it's desired to perform an operation on an optional value that can be ignored if the value contained within is null. In order to avoid long `if(value != null) { // do something... }` boilerplate, a special syntax is provided for dealing with optional resolving: Null-conditional operations.
 
+```csharp
+value?();     // Null-conditional direct function calling will call value if it's not null
+value?.field; // Null-conditional field access will return the value of field if value is not null
+value?[0];    // Null-conditional subscription will return the value on the list if value is not null
+```
+
 Null-conditionals provide a special syntax for function calls, field accesses and array accesses (or `subscription`) to values that are safely ignored if the underlying value is null
 
 ```csharp
