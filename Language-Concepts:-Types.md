@@ -449,7 +449,7 @@ var n3 = n1! + n2; // The exclamation mark after n1 unwraps the optional and ret
 ```
 ***Note:*** *Be careful, though, as unwrapping an optional type that contains a null value during runtime results in an exception! To check whether a variable contains a null value, verify whether it equates it to null first (e.g. `if (n1 != null) { <n1 is not null...> }`)*
 
-#### Null-conditional operations
+##### Null-conditional operations
 
 Sometimes, it's desired to perform an operation on an optional value that can be ignored if the value contained within is null. In order to avoid long `if(value != null) { // do something... }` boilerplate, a special syntax is provided for dealing with optional resolving: Null-conditional operations.
 
