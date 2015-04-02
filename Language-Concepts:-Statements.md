@@ -5,6 +5,7 @@ ZScript features a very handy and familiar set of control flow statements:
 * [`if/else if/else`](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Statements#ifelse-ifelse)
 * [`while`](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Statements#while)
 * [`for`](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Statements#for)
+* [`for each`]
 * [`switch`](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Statements#switch)
 
 and miscellaneous statements:
@@ -203,6 +204,35 @@ Is an equivalent of the first sample, and prints:
 
 If the `<condition>` is omitted, the loop runs indefinitely.
 
+#### for each
+
+A common use case for `for` loops is the iteration through items of a list, and for those cases, a special syntax is available for the `for` loop, called `for each`:
+
+```csharp
+for(var item in list)
+{
+    ...
+}
+```
+
+In `for each` loops, the runtime automatically iterates through and assigns the values contained in `list` in the `item` variable for each iteration of the loop.
+
+```csharp
+var list = [0, 1, 2, 3];
+for(var item in list)
+{
+    print(list);
+}
+```
+Prints:
+```
+0
+1
+2
+3
+```
+
+*Note: Values provided to iterate in a `for each` loop must be a list type.*
 
 #### switch
 
