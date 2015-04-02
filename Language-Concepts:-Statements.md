@@ -5,7 +5,7 @@ ZScript features a very handy and familiar set of control flow statements:
 * [`if/else if/else`](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Statements#ifelse-ifelse)
 * [`while`](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Statements#while)
 * [`for`](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Statements#for)
-* [`for each`]
+* [`for each`](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Statements#for-each)
 * [`switch`](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Statements#switch)
 
 and miscellaneous statements:
