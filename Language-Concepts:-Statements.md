@@ -232,6 +232,17 @@ Prints:
 3
 ```
 
+You can also use a `let` declaration to create a constant iteration item, which is useful when you want to avoid accidentally reassigning the iterator item in the body of the loop:
+
+```csharp
+var list = [0, 1, 2, 3];
+for(let item in list)
+{
+    item = 1; // Error: Cannot reassign constant 'item'
+    print(list);
+}
+```
+
 *Note: Values provided to iterate in a `for each` loop must be a list type.*
 
 #### switch
