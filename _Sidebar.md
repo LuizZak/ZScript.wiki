@@ -9,7 +9,7 @@
   * [`any` type](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Types#any-type)
   * [Void type](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Types#void-type)
   * [Callable types](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Types#callable-type)
-  * [Tuples Types](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Types#tuples)
+  * [Tuples](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Types#tuples)
   * [Optional Types](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Types#optionals)
     * [Unwrapping](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Types#unwrapping)
     * [Null-conditional](https://github.com/LuizZak/ZScript/wiki/Language-Concepts:-Types#null-conditional-operations)
