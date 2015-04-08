@@ -425,6 +425,69 @@ var someVoidFunc:(int->void) = ...;
 var assign = someVoidFunc(); // Invalid: Callable 'someVoidFunc' returns void, which is not a valid type for a variable
 ```
 
+### Tuples
+
+Tuples are fixed anonymous structures that can be used to conveniently pass around multiple values as one structure.
+
+Tuples are created by grouping values inside a parenthesis with a comma:
+
+```csharp
+var point = (5, 10); // Creates a tuple with two integer indexes
+```
+
+Values in a tuple can be accessed by using a `.<index>` notation, where `<index>` is the index of the value to access:
+
+```csharp
+var point = (5, 10); // Creates a tuple with two integer indexes
+print(point.0, point.1); // Prints the tuple indexes
+```
+Prints:
+```
+5 10
+```
+
+Tuple indexes can be labeled for better context when interacting with entries
+
+```csharp
+var name = (first: "John", last: "Doe");
+print(name.first, name.last);
+```
+Prints:
+```
+John Doe
+```
+
+*Note: Tuples are strongly typed structures, and cannot have their field type changed once created*
+
+Here, a sample of usage of tuples is showcased to allow multiple return values from a function
+
+```csharp
+func minMax(values:int...) : (int, int)?
+{
+  // No value to count
+  if(((int)values.Count) == 0)
+    return null;
+  
+  var min = values[0];
+  var max = values[0];
+  for(var i in values)
+  {
+    min = i < min ? i : min;
+    max = i > max ? i : max;
+  }
+  return (min, max);
+}
+
+var result = minMax(0, 1, -5, 7);
+print(result!.min);
+print(result!.max);
+```
+Prints:
+```
+-5
+7
+```
+
 ### Optionals
 
 In ZScript, values cannot directly represent `null` to specify a lack of value, instead values that can be null need to be specified as an Optional type.
