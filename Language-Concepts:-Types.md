@@ -435,6 +435,12 @@ Tuples are created by grouping values inside a parenthesis with a comma:
 var point = (5, 10); // Creates a tuple with two integer indexes
 ```
 
+Tuple type signatures are created by grouping multiple types in parenthesis separated by commas, just like tuple values:
+
+```csharp
+var point:(int, int) = (0, 0);
+```
+
 Values in a tuple can be accessed by using a `.<index>` notation, where `<index>` is the index of the value to access:
 
 ```csharp
