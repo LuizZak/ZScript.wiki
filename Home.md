@@ -64,10 +64,10 @@ Variables and constants in ZScript are typed, and a type must be provided at tim
 
 Some of the features proposed by the language are not fully implemented, and some are still somewhat unstable, as specified by the table bellow.
 
-Feature  | Status | Author's thoughs
+Feature  | Status | Author's thoughts
 ------------- | ------------- | ------------
 Variables & constants  | Implemented | Still missing things like analysis of initialization before usages.
-Type System | Partially Implemented | A static type system is in place, and it can already bind types to their corresponding native types. There's still no native class binding, so trying to cast classes or use classes in generic structures like lists and dictionaries results in errors. I'm also not fully sure about the ability of the type system to infer a common type between two types, it currently allows things like inferring that a list that contains integers and floats as of '[float]' type, when it really contains integers, too.
+Type System | Partially Implemented | A static type system is in place, and it can already bind types to their corresponding native types. Classes are binded down to native classes in the C# runtime, which are generated during compilation. A generic type system is being considered, too.
 Expression Evaluation | Implemented | Working completely.
 Statements | Implemented | Modifications for the `switch` statement are planned, though.
 Functions  | Implemented | Working completely.
