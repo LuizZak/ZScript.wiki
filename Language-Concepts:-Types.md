@@ -494,6 +494,19 @@ Prints:
 7
 ```
 
+Tuples compare value-wise, so when comparing tuples with the `==` operator, they compare each value for equality:
+
+```csharp
+var t1 = (0, 0);
+var t2 = (0, 0);
+
+print(t1 == t2); // Prints 'True'
+
+t2 = (1, 0);
+
+print(t1 == t2); // Prints 'False', the first index of the tuples no longer match
+```
+
 ### Optionals
 
 In ZScript, values cannot directly represent `null` to specify a lack of value, instead values that can be null need to be specified as an Optional type.
