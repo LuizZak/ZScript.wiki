@@ -468,7 +468,7 @@ John Doe
 Here, a sample of usage of tuples is showcased to allow multiple return values from a function
 
 ```csharp
-func minMax(values:int...) : (int, int)?
+func minMax(values:int...) : (min: int, max: int)?
 {
   // No value to count
   if(((int)values.Count) == 0)
